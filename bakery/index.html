@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fae4df"><title>Buttercup Bakery · Animal Café</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="characters.js"></script><script src="mini-art.js" defer></script><script src="studio.js" defer></script><link rel="stylesheet" href="shop.css"><link rel="stylesheet" href="events.css"><script defer src="shop.js"></script><script defer src="menu.js"></script><script defer src="events.js"></script><link rel="stylesheet" href="lobby.css"><script defer src="themed-decor.js"></script><script defer src="room-art.js"></script><script defer src="walk.js"></script><script defer src="lobby.js"></script><link rel="stylesheet" href="staff.css"><script defer src="staff.js"></script><link rel="stylesheet" href="equipment.css"><script defer src="equipment.js"></script><link rel="stylesheet" href="street.css"><script defer src="street-actors.js"></script><script defer src="street-geometry.js"></script><script defer src="market-visitors.js"></script><script defer src="conversations.js"></script><script defer src="street.js"></script><script defer src="neighborhood.js"></script><script defer src="groceries.js"></script><link rel="stylesheet" href="market-room.css"><link rel="stylesheet" href="market-counter.css"><link rel="stylesheet" href="village-room.css"><script defer src="village-decor.js"></script><script defer src="village-neighbors.js"></script><script defer src="village-room.js"></script><script defer src="market-room.js"></script><script defer src="market-counter.js"></script><link rel="stylesheet" href="quest-games.css"><script defer src="quest-games.js"></script><script defer src="errands.js"></script><script src="game.js" defer></script>
+</head>
+<body>
+<div class="awning" aria-hidden="true"></div>
+<div class="shell">
+<header><div class="brand"><canvas data-mini="logo" aria-hidden="true"></canvas><span>Buttercup <i>Bakery</i></span></div><div class="head-tools"><button type="button" class="difficulty-button" id="difficulty" aria-haspopup="dialog">Difficulty · Cozy</button><span class="stat day"><i data-icon="sun"></i><span class="day-count"><span id="day">Day 1</span><small id="day-goal">0 / 5 served</small></span></span><span class="stat coins"><i data-icon="coin"></i><span id="coins">0</span></span><button id="pantry-button" type="button" title="Check bakery pantries" aria-label="Check bakery pantries">🧺</button><button class="icon-btn" id="sound" aria-label="Turn sound on" aria-pressed="false"></button></div></header>
+<aside id="errand-note" popover="manual" role="status" aria-label="Pinned favors" hidden><strong></strong><ul></ul></aside><main>
+<div class="title-row"><h1>Baking counter<span class="sparkles" aria-hidden="true">✦</span></h1><button class="help" id="help"><i data-icon="help"></i>How to play</button></div>
+<div class="kitchen-nav"><button type="button" id="leave-kitchen">Return to café floor</button><span id="kitchen-location"></span><label hidden>Order <select id="kitchen-tickets"></select></label></div><p id="kitchen-notice" hidden></p><div id="kitchen-alert" role="status" hidden></div>
+<div class="workbench">
+<aside class="ticket" aria-labelledby="ticket-title">
+<div class="ticket-top"><span id="ticket-title"><i data-icon="ticket"></i>Order ticket</span><small id="ticket-number">Nº 001</small></div>
+<div class="ticket-body"><div class="customer"><div class="avatar"><canvas id="portrait" data-mini="miso" role="img" aria-label="Miso the cat"></canvas></div><div><div class="eyebrow">CUSTOMER</div><h2 id="customer-name">Miso</h2></div></div>
+<blockquote id="quote"></blockquote><div class="perforation"></div>
+<div class="eyebrow request-label">ON THE TICKET</div><ul id="requests"></ul>
+<div class="ticket-tip"><span><i data-icon="coin"></i>Perfect order</span><b id="reward">+30</b></div></div>
+</aside>
+<section class="cake-area" aria-label="Cake decorating station">
+<div class="stage"><canvas id="studio" role="img" aria-label="Your cake on the bakery counter"></canvas><span class="live-label"><span></span> Cake preview</span></div>
+<div class="cake-actions"><button id="undo" class="undo" disabled><i data-icon="undo"></i>Undo</button><button id="serve" class="serve"><i data-icon="cloche"></i>Pack order</button></div>
+</section>
+<section class="tray" aria-labelledby="tray-title"><div class="tray-heading"><div class="heading-icon"><i data-icon="whisk"></i></div><h2 id="tray-title">Ingredient tray</h2></div>
+<div class="tabs" role="tablist" aria-label="Ingredient category"><button role="tab" id="base-tab" data-cat="base">Sponge</button><button role="tab" id="frosting-tab" data-cat="frosting">Frosting</button><button role="tab" id="topping-tab" data-cat="topping">Topping</button></div>
+<div class="choices" id="choices" role="tabpanel" aria-label="Ingredient choices"></div>
+<div class="tray-foot"><i data-icon="hand"></i>Tap an ingredient to add it.</div></section>
+</div>
+<section class="shift" aria-labelledby="shift-title"><span class="shift-icon"><i data-icon="store"></i></span><div class="shift-text"><h2 id="shift-title">Today's shift</h2><span id="shift-status">0 of 5 orders served</span></div><div class="progress" id="progress" aria-hidden="true"></div><span class="streak"><i data-icon="flame"></i><span id="streak">0 streak</span></span></section>
+</main></div>
+<aside id="stock-popup" role="alert" hidden><strong>Pantry alert</strong><p></p><button type="button">Dismiss</button></aside>
+<aside id="queue-popup" class="queue-popup" role="region" aria-label="Bakery notice" hidden><div role="status"><strong></strong><p></p></div><div><button type="button" class="visit">Visit bakery</button><button type="button" class="dismiss">Dismiss</button></div></aside>
+<dialog id="modal"><div id="modal-body"></div></dialog><div id="announce" class="sr" aria-live="polite"></div>
+</body></html>

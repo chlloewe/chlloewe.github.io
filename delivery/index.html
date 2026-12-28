@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbefd9"><title>Butterpost Bakery · Delivery route</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="walk.css">
+</head>
+<body>
+<header class="mast"><div class="mast-inner">
+<a class="brand" href="#route" aria-label="Butterpost Bakery home"><img src="logo.svg" alt=""><span>Butterpost<small>BAKERY DELIVERY CLUB</small></span></a>
+<nav aria-label="Game"><button class="tab active" data-tab="route"><i data-icon="map"></i>Delivery route</button><button class="tab" data-tab="recipes"><i data-icon="book"></i>Recipe book</button><button class="tab" data-tab="album"><i data-icon="stamp"></i>Stamp album</button><button class="tab" data-tab="market"><i data-icon="basket"></i>Lane shop</button></nav>
+<div class="utilities"><button class="round" id="sound" title="Turn sound on" aria-label="Turn sound on"><i data-icon="mute"></i></button><button class="round" id="help" title="How to play" aria-label="How to play"><i data-icon="help"></i></button></div></div></header>
+<main><section class="intro"><div><div class="kicker"><span class="dash"></span> BUTTERPOST NEIGHBORHOOD <span class="dash"></span></div><h1 id="page-title">Maple Lane</h1><p id="subtitle">Follow the address clues, knock on doors, and deliver your pastries.</p></div><div class="counters"><button id="switch-courier" class="pill" aria-label="Choose your animal courier"><img src="courier-bunny.png" alt="">Courier</button><span class="pill day"><i data-icon="sun"></i><span id="day"></span></span><span class="pill coins"><span class="coin">★</span><span id="coins">0</span></span></div></section>
+<section id="route" class="game-grid"><div class="left-col">
+<section class="play-frame frame" aria-label="Walkable Maple Lane">
+<div id="viewport" tabindex="0" aria-label="Maple Lane. Move with WASD or arrow keys. Press E to knock.">
+<div id="world"><img class="block-art west" src="lane.webp" alt=""><img class="block-art middle" src="market-lane.webp" alt=""><img class="block-art east" src="lane-east.webp" alt=""><div id="doors"></div><div id="hazards" aria-hidden="true"></div>
+<div id="street-life"></div><div id="street-line" class="world-bubble" role="status" hidden></div><div id="doorway" hidden><span></span></div><div id="resident" class="actor" hidden><img alt=""></div><div id="player" class="actor"><img src="courier-bunny.png" alt="Bunny courier"></div>
+<div id="speech" class="world-bubble" hidden></div></div>
+<div class="map-label"><i data-icon="pin"></i> <span id="block-name">West block</span></div>
+<div class="street-map" aria-hidden="true"><div class="track"><b id="map-dot"></b></div></div>
+</div>
+<div class="walk-bar"><span class="touch-hint">Tap the street to walk</span><span id="walk-hint"><kbd>WASD</kbd> <span>or</span> <kbd>↑←↓→</kbd> Move</span><button id="knock" class="knock" disabled><kbd>E</kbd> Knock</button></div>
+</section>
+<section id="chat" class="frame" hidden aria-label="Doorstep conversation"></section>
+<section class="basket frame"><div class="section-head"><h2><i data-icon="basket"></i> Your basket</h2><span class="fine" id="basket-count"></span></div><p class="pack-help">Choose pastries to pack a parcel. Tap a packed item to take one out.</p><div id="pastries"></div><div class="parcel-tray"><b>Your parcel</b><div id="parcel" aria-live="polite"></div></div></section>
+</div><div class="right-col"><aside class="board frame"><div class="board-heading"><span class="board-pin"></span><div class="section-head"><h2><i data-icon="clipboard"></i> Order board</h2><span id="progress-num" class="count"></span></div><div id="progress" class="progress"></div></div><div id="orders"></div><div class="board-foot"><i data-icon="heart"></i><span id="goal"></span></div></aside><section class="couriers frame"><div class="section-head"><h2>Your courier</h2><i data-icon="stamp"></i></div><div id="avatars"></div></section></div></section>
+<section id="collection" hidden></section><div id="toast" role="status" aria-live="polite"></div>
+</main>
+<dialog id="dialog"><form method="dialog"><button class="close round" aria-label="Close">×</button></form><div id="dialog-content"></div></dialog>
+<script src="neighbors.js"></script><script src="districts.js"></script><script src="stories.js"></script><script src="local-stories.js"></script><script src="game.js"></script><script src="gait.js"></script><script src="walk.js"></script><script src="street-life.js"></script><script src="market.js"></script></body></html>
