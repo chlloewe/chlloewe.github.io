@@ -13,3 +13,5 @@
 article ul{padding-left:1.25em;margin:8px 0 20px}article li+li{margin-top:9px}article li::marker{color:#7952a8}article .experiments ul{margin-bottom:0}article blockquote{font-size:1.14rem;margin-bottom:18px}article .columns small{margin-top:16px}article .back+aside{margin-top:22px}article .columns{margin:28px 0}article,#reflection{margin-top:48px;padding-top:38px}
 
 .card{display:flex;flex-direction:column;min-width:0}.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:1rem;margin-top:auto;padding-top:16px}.actions a:last-child{color:#593c87;text-decoration:underline;text-underline-offset:4px}.play{display:inline-block;background:#634296;color:white;padding:9px 16px;font:600 1rem/1.4 system-ui;border-radius:10px}.play:hover{background:#41266d;color:white}article>.play{margin-bottom:20px}@media(max-width:540px){.actions{flex-direction:column;align-items:start;gap:8px}.grid h3{font-size:1.12rem}}
+
+#environment{margin:32px 0}#environment h3{margin:10px 0 18px}video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#161325;margin-bottom:16px}#tour-note{max-width:790px}.film-link{margin:0 22px 20px 0}
